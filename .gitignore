@@ -1,0 +1,9 @@
+data/
+*.fif
+*.vhdr
+*.eeg
+*.vmrk
+*.edf
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
